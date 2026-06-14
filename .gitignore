@@ -1,0 +1,11 @@
+.gradle/
+.idea/
+build/
+app/build/
+local.properties
+*.iml
+tokentracker.jks
+*.jks
+keystore.properties
+main.js
+usageSample.md
