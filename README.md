@@ -2,6 +2,8 @@
 
 Android 桌面小组件，查看 DeepSeek 和 AICodeMirror 的余额、消费和模型用量。
 
+![效果图](screenshot.jpg)
+
 ## 功能
 
 - **桌面小组件**：余额、今日消费、月度消费、Top 2 模型明细
